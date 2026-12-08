@@ -24,6 +24,8 @@ A true-color image can use millions of colors. Color quantization replaces them 
 | BIRCH | scikit-learn | Tree-based clustering, then merged to K |
 | DBSCAN | scikit-learn | Has no K, so it needs extra handling (see section 5) |
 
+![image](./graphs/kodim01_k8_vs_orig.png)
+
 ### Status
 In progress. The pipeline and the results tables work. The Conclusion section of the notebook is still empty.
 
