@@ -24,8 +24,6 @@ A true-color image can use millions of colors. Color quantization replaces them 
 | BIRCH | scikit-learn | Tree-based clustering, then merged to K |
 | DBSCAN | scikit-learn | Has no K, so it needs extra handling (see section 5) |
 
-![image](./graphs/kodim01_k8_vs_orig.png)
-
 ### Status
 In progress. The pipeline and the results tables work. The Conclusion section of the notebook is still empty.
 
@@ -169,7 +167,7 @@ The Result section loops over all images, K in [2, 4, 8, 16] and all methods, th
 
 **Summary:** K-Means and GMM give the best quality at every K and are very close to each other. DBSCAN makes the smallest files but has the worst quality. Quality rises for all methods as K grows.
 
-Plots are in `graphs/`.
+![image](./graphs/kodim01_k8_vs_orig.png)
 
 ---
 
