@@ -190,13 +190,3 @@ The Result section loops over all images, K in [2, 4, 8, 16] and all methods, th
 
 **Metrics**
 - scikit-image metrics (SSIM): https://scikit-image.org/docs/stable/api/skimage.metrics.html
-
----
-
-## 9. Author
-
-Monotai, Data Science and Machine Learning, Cambodia Academy of Digital Technology (CADT)
-
-## 10. License
-
-(add a license here, for example MIT)
